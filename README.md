@@ -74,7 +74,7 @@
 
 <!-- <img src="https://github-stats-extended.vercel.app/api/top-langs?username=amartinezdev&layout=compact&hide_progress=true&langs_count=6&hide_values=true&theme=dark&v=2" alt="Top Lenguages" /> -->
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=amartinezdev&layout=compact&langs_count=6&hide_values=true&theme=one_dark_pro&hide=G-code" alt="Top Lenguages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=amartinezdev&layout=compact&langs_count=6&hide_values=true&theme=dark&hide=G-code" alt="Top Lenguages" />
 
 
 </div>
